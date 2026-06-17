@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GenomeOcean Diver</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen">
+
+  <!-- Header -->
+  <header class="border-b border-slate-800 bg-slate-900/60 backdrop-blur">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div>
+        <h1 class="text-2xl font-bold tracking-tight">
+          🌊 GenomeOcean <span class="text-teal-400">Diver</span>
+        </h1>
+        <p class="text-sm text-slate-400">
+          Paste DNA, dive in — see its model-completed continuation, predicted genes, origin, and a plain-English breakdown.
+        </p>
+      </div>
+      <div id="health" class="text-xs text-right text-slate-500"></div>
+    </div>
+  </header>
+
+  <!-- Input bar -->
+  <section class="max-w-6xl mx-auto px-6 pt-6">
+    <div class="bg-slate-900 rounded-xl border border-slate-800 p-4">
+      <label class="block text-sm font-medium text-slate-300 mb-2">
+        DNA sequence <span class="text-slate-500">(A, C, G, T — anything else is ignored)</span>
+      </label>
+      <textarea id="seq-input" rows="3"
+        class="w-full bg-slate-950 border border-slate-700 rounded-lg p-3 font-mono text-sm text-teal-200 focus:outline-none focus:ring-2 focus:ring-teal-500 resize-y"
+        placeholder="ATGATTGCGACCGGTAAACTG..."></textarea>
+
+      <div class="flex flex-wrap items-center gap-3 mt-3">
+        <button id="submit-btn"
+          class="bg-teal-500 hover:bg-teal-400 text-slate-950 font-semibold px-5 py-2 rounded-lg transition inline-flex items-center gap-2 disabled:opacity-70">
+          Submit &amp; Dive
+        </button>
+        <button id="example-btn"
+          class="text-sm text-slate-300 hover:text-white border border-slate-700 hover:border-slate-500 px-3 py-2 rounded-lg transition">
+          Load example
+        </button>
+        <label class="flex items-center gap-2 text-sm text-slate-400 ml-1 select-none">
+          <input id="generate-toggle" type="checkbox" checked
+            class="accent-teal-500 w-4 h-4" />
+          Auto-complete the DNA forward
+        </label>
+        <span id="status" class="text-sm text-slate-500 ml-auto"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Results (full width) -->
+  <main class="max-w-6xl mx-auto px-6 py-6">
+    <div id="details">
+      <div class="text-slate-500 text-sm bg-slate-900 border border-slate-800 rounded-xl p-6">
+        Submit a sequence to see its full annotation here. Then use
+        <span class="text-slate-300">“Copy full report”</span> to grab everything as text.
+      </div>
+    </div>
+  </main>
+
+  <footer class="max-w-6xl mx-auto px-6 py-6 text-xs text-slate-600 border-t border-slate-800 mt-4">
+    GenomeOcean Diver — research prototype. Annotations are computational inferences, not database alignments or experimental results.
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{
+  "window_min_bp": 400,
+  "window_max_bp": 400,
+  "per_organism": 50,
+  "span_bp": 300000,
+  "organisms": [
+    {
+      "name": "Escherichia coli K-12",
+      "accession": "NC_000913.3",
+      "group": "Gammaproteobacteria",
+      "windows": 50
+    },
+    {
+      "name": "Bacillus subtilis 168",
+      "accession": "NC_000964.3",
+      "group": "Firmicutes",
+      "windows": 50
+    },
+    {
+      "name": "Mycobacterium tuberculosis H37Rv",
+      "accession": "NC_000962.3",
+      "group": "Actinobacteria",
+      "windows": 50
+    },
+    {
+      "name": "Staphylococcus aureus NCTC8325",
+      "accession": "NC_007795.1",
+      "group": "Firmicutes (low GC)",
+      "windows": 50
+    },
+    {
+      "name": "Pseudomonas aeruginosa PAO1",
+      "accession": "NC_002516.2",
+      "group": "Gammaproteobacteria",
+      "windows": 50
+    },
+    {
+      "name": "Streptomyces coelicolor A3(2)",
+      "accession": "NC_003888.3",
+      "group": "Actinobacteria (high GC)",
+      "windows": 50
+    },
+    {
+      "name": "Helicobacter pylori 26695",
+      "accession": "NC_000915.1",
+      "group": "Epsilonproteobacteria",
+      "windows": 50
+    },
+    {
+      "name": "Synechocystis sp. PCC 6803",
+      "accession": "NC_000911.1",
+      "group": "Cyanobacteria",
+      "windows": 50
+    },
+    {
+      "name": "Methanocaldococcus jannaschii",
+      "accession": "NC_000909.1",
+      "group": "Archaea (Euryarchaeota)",
+      "windows": 50
+    }
+  ]
+}
